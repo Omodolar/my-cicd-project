@@ -1,0 +1,74 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - Eclipse
+.eclipse/
+.eclipseproject
+.classpath
+.project
+.settings/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - NetBeans
+nbproject/
+.nb-gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Application logs
+application.log
+application-*.log
+
+# Build output
+*.class
+*.jar
+*.war
+*.ear
+
+# JUnit
+.junit/
+test-results/
+
+# Jacoco coverage
+.jacoco/
+coverage/
+
+# Other
+node_modules/
+.gradle/
+.pytest_cache/
+__pycache__/
