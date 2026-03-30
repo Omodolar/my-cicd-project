@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Java Backend Application
 
 A production-ready Java Spring Boot backend application with REST APIs, comprehensive testing, Docker support, and GitHub Actions CI/CD pipeline.
@@ -409,3 +410,6 @@ For issues and questions:
 ---
 
 **Happy Coding!** 🚀
+=======
+# my-cicd-project
+>>>>>>> origin/main
